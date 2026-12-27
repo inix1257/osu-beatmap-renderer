@@ -21,7 +21,7 @@ npm install osu-beatmap-renderer pixi.js
 | `previewClip` | `null` (off) | The audio is a clip starting at PreviewTime (e.g. osu!'s ~10 s preview MP3). Outside the clip the audio stays paused and the map plays on silently. `{ maxDurationMs }` caps the clip length and is used until the audio's duration is known; `true` means no cap. |
 | `backgroundFit` | `"cover"` | `"cover"` or `"contain"`. |
 | `backgroundTint` | `0xffffff` | Tint of the background image (`0x5a5a5a` dims it like the game). |
-| `assetBaseUrl` | GitHub raw `assets/` | Base URL of the bundled skin and hitsounds. |
+| `assetBaseUrl` | GitHub raw `assets/` at a fixed version tag | Base URL of the bundled skin and hitsounds. |
 | `baseUrl` | `""` | Prefix of the legacy token endpoints (`updateBeatmap`). |
 
 ## Playback API

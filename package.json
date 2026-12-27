@@ -1,6 +1,6 @@
 {
   "name": "osu-beatmap-renderer",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Standalone osu! beatmap renderer powered by PixiJS. Parses .osu files and renders hit objects with hitsounds.",
   "repository": {
     "type": "git",
@@ -27,7 +27,8 @@
     "build": "vite build",
     "dev": "vite --config vite.demo.config.js",
     "serve": "node scripts/serve-dist.mjs",
-    "test": "node --test \"test/**/*.test.js\""
+    "test": "node --test \"test/**/*.test.js\"",
+    "prepublishOnly": "npm test && npm run build"
   },
   "peerDependencies": {
     "pixi.js": ">=7.0.0"

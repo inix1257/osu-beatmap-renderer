@@ -3,7 +3,17 @@
 This project follows [Semantic Versioning](https://semver.org/). While in
 0.x, a minor release may contain breaking changes.
 
+## 0.2.1
+
+### Changed
+- The default `assetBaseUrl` points at the `v0.2.0` tag instead of `main`, so
+  later changes to `assets/` cannot affect a published version. Versions up to
+  0.1.2 still read `main`: keep the existing files there.
+- `npm publish` runs the tests and rebuilds `dist/` first (`prepublishOnly`).
+
 ## 0.2.0
+
+Not published to npm; its changes ship with 0.2.1.
 
 Without the new options the engine behaves as in 0.1.2, apart from the
 `pause()` fix.
